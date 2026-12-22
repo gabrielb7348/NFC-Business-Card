@@ -1,5 +1,7 @@
-Part,Type,Qty,Unit Price,Line Total,Link
-220nF Capacitor (C21120),Part,1,,,https://jlcpcb.com/partdetail/21832-CL10B224KA8NNNC/C21120
-2V LED (C2296),Part,1,0.0148,0.0148,https://jlcpcb.com/partdetail/Hubei_KentoElec-17_21SUYCTR8/C2296
-47 Ohm Resistor (C23182),Part,1,0.0015,0.0015,https://jlcpcb.com/partdetail/23909-0603WAF470JT5E/C23182
-NT3H2111W0FHKH NFC chip (C710403),Part,1,0.5503,0.5503,https://jlcpcb.com/partdetail/NxpSemicon-NT3H2111W0FHKH/C710403
+Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes
+220nF Capacitor (C21120),Part,1,0.0078,0.0078,https://jlcpcb.com,
+2V LED (C2296),Part,1,0.0148,0.0148,https://jlcpcb.com,
+47 Ohm Resistor (C23182),Part,1,0.0015,0.0015,https://jlcpcb.com,
+NT3H2111W0FHKH NFC chip (C710403),Part,1,0.5503,0.5503,https://jlcpcb.com,
+Total,,,,0.5744,,,,
+``` [0.1.1]
