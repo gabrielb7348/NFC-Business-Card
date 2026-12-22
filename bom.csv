@@ -4,7 +4,7 @@ Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes
 47 Ohm Resistor (C23182),Part,1,0.0015,0.0015,https://jlcpcb.com/partdetail/23909-0603WAF470JT5E/C23182,JLCPCB,Grant,Component
 NT3H2111W0FHKH NFC chip (C710403),Part,1,0.5503,0.5503,https://jlcpcb.com/partdetail/NXP-NT3H2111W0FHKH/C710403,JLCPCB,Grant,Component
 PCB fabrication (5 boards),PCB,1,2.00,2.00,https://jlcpcb.com,JLCPCB,Grant,5 PCBs
-SMT assembly (5 boards),Part,1,16.18,16.18,,JLCPCB,Grant,Assembly service
+SMT assembly (5 boards),Part,1,16.76,16.76,https://jlcpcb.com/partdetail/JLCPCBAssembly-SMT/C9900162998,JLCPCB,Grant,SMT assembly service for 5 boards
 Shipping to Romania (Global Standard Direct Line),Shipping,1,10.46,10.46,https://jlcpcb.com,JLCPCB,Grant,Estimated shipping
 JLCPCB coupon discount,Tax or fee,1,-9.99,-9.99,https://jlcpcb.com,JLCPCB,Grant,Applied coupon discount
-Total,,,,19.2244,,,,
+Total,,,,19.8044,,,,
